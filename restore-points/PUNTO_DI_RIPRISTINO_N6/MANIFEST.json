@@ -1,0 +1,42 @@
+{
+  "restorePoint": "PUNTO DI RIPRISTINO N.6",
+  "createdAtUtc": "2026-12-29T18:45:02Z",
+  "immutable": true,
+  "archiveFile": "snapshot.tar.gz",
+  "archiveSha256": "6f78fa7bf793c326b938a130420b22dd29092f24252623ba9ae2adb58bcdc2ff",
+  "archiveSizeBytes": 57127638,
+  "archivedFileCount": 327,
+  "includedPaths": [
+    "src",
+    "public",
+    "index.html",
+    "package.json",
+    "tsconfig.json",
+    "vite.config.ts",
+    "metadata.json"
+  ],
+  "liveUrl": "https://lucafalace-aic.ai.studio",
+  "invariants": {
+    "galleriaEventsTotal": 32,
+    "galleriaPremiMedia": 19,
+    "galleriaMostreMuseo": 13,
+    "galleriaEventsWithVerifiedCover": 32,
+    "galleriaEventsPendingOriginalPhoto": 0,
+    "galleriaEventsChronologicalOrder": "2024 -> 1997 (Inaugurazione Fondazione AIC -> Prima intervista RAI 2)",
+    "galleriaBooksTotal": 50,
+    "galleriaBooksPreIA": 46,
+    "galleriaBooksPostIA": 4,
+    "galleriaAlbumsInGallery": 63,
+    "galleriaAlbumsChronologicalOrder": "1..58 (2024 -> 1997) + 59..62 (raccolte complessive e trasversali)",
+    "galleriaUniformFraming": "object-contain (tutte le copertine centrate senza ritaglio)",
+    "album47Cover": "/assets/album-covers/album_47_capodimonte_scrittura.jpg",
+    "album48Cover": "/assets/album-covers/album_48_performance_scrittura.jpg",
+    "connectExperimentDate": "14/02/2014",
+    "mostraSincronismoDate": "04/03/2014",
+    "volume6Integrated": true,
+    "heroOpeningTextUpdated": true,
+    "draftsExcluded": true
+  },
+  "gitRepositoryPresent": false,
+  "note": "Snapshot locale immutabile protetto in sola lettura (chmod -R a-w). Non modificare né sovrascrivere. Si raccomanda backup esterno o sincronizzazione GitHub."
+}
