@@ -1,0 +1,35 @@
+{
+  "restorePoint": "PUNTO DI RIPRISTINO N.5",
+  "createdAtUtc": "2026-12-29T11:10:33Z",
+  "immutable": true,
+  "archiveFile": "snapshot.tar.gz",
+  "archiveSha256": "e86158619dbee3c4ff886026ab87492218fe58abb405b8abb746e2cfc38fda32",
+  "archiveSizeBytes": 48543986,
+  "archivedFileCount": 264,
+  "includedPaths": [
+    "src",
+    "public",
+    "index.html",
+    "package.json",
+    "tsconfig.json",
+    "vite.config.ts",
+    "metadata.json"
+  ],
+  "invariants": {
+    "galleriaEventsTotal": 32,
+    "galleriaPremiMedia": 19,
+    "galleriaMostreMuseo": 13,
+    "galleriaEventsWithVerifiedCover": 32,
+    "galleriaEventsPendingOriginalPhoto": 0,
+    "galleriaBooksTotal": 50,
+    "galleriaBooksPreIA": 46,
+    "galleriaBooksPostIA": 4,
+    "galleriaAlbumsInGallery": 62,
+    "totalUniqueGooglePhotosAlbums": 71,
+    "volume6Integrated": true,
+    "heroOpeningTextUpdated": true,
+    "connectionExperimentDate": "14/02/2014"
+  },
+  "gitRepositoryPresent": false,
+  "note": "Snapshot locale immutabile protetto in sola lettura (chmod -R a-w). Non modificare né sovrascrivere. Si raccomanda backup esterno o sincronizzazione GitHub."
+}

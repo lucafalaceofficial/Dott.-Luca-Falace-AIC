@@ -1,0 +1,37 @@
+{
+  "restorePoint": "PUNTO DI RIPRISTINO N.3",
+  "createdAtUtc": "2026-12-29T09:39:06Z",
+  "immutable": true,
+  "archiveFile": "snapshot.tar.gz",
+  "archiveSha256": "9d478989d55cf044949063b932449b3120025708373d77d9041c2547f4f3213b",
+  "archiveSizeBytes": 45921837,
+  "archivedFileCount": 252,
+  "includedPaths": [
+    "src",
+    "public",
+    "index.html",
+    "package.json",
+    "tsconfig.json",
+    "vite.config.ts",
+    "metadata.json"
+  ],
+  "invariants": {
+    "filmografiaVideos": 18,
+    "filmografiaEntry16": "Lucio Falace — Mediaset Canale 5, Maurizio Costanzo Show (1995)",
+    "filmografiaEntry17": "Lucio Falace — RAI 1, I Cervelloni (1995, prima serata · 1° premio)",
+    "filmografiaEntry18": "DALLA MECCANICA QUANTISTICA AL CAMPO UNIFICATO HERTZIANO DI LUCA FALACE",
+    "galleriaEventsTotal": 32,
+    "galleriaPremiMedia": 19,
+    "galleriaMostreMuseo": 13,
+    "galleriaEventsWithVerifiedCover": 22,
+    "galleriaEventsPendingOriginalPhoto": 10,
+    "galleriaBooksTotal": 50,
+    "galleriaBooksPreIA": 46,
+    "galleriaBooksPostIA": 4,
+    "galleriaAlbumsTotal": 48,
+    "timelineRecordsTotal": 151,
+    "connectionExperimentDate": "14/02/2014"
+  },
+  "gitRepositoryPresent": false,
+  "note": "Snapshot locale immutabile protetto in sola lettura (chmod -R a-w). Non modificare né sovrascrivere. Si raccomanda backup esterno o sincronizzazione GitHub."
+}
